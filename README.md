@@ -1,37 +1,99 @@
-<!-- Header banner-- > <div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=220&section=header&text=Shriyashi%20Kathait&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CSE%20%7C%20Data%20Science%20%7C%20Full%20Stack%20Developer&descSize=18&descAlignY=60" alt="header" width="100%"/> <!-- Typing animation --> <a href="https://github.com/shriyashi2007-lang"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+profile+%F0%9F%91%8B;I'm+Shriyashi+%E2%9C%A8;B.Tech+CSE+%E2%80%94+Data+Science+%F0%9F%8E%93;Full+Stack+%7C+MERN+%7C+DSA+%F0%9F%9A%80" alt="Typing SVG" /> </a> <br/> <img src="https://komarev.com/ghpvc/?username=shriyashi2007-lang&label=Profile%20views&color=a855f7&style=for-the-badge" alt="profile views"/> <img src="https://img.shields.io/github/followers/shriyashi2007-lang?style=for-the-badge&logo=github&color=6366f1" alt="followers"/> </div>
-👩‍💻 About Me
-<img align="right" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="coding sticker"/>
-
-👋 Welcome to my GitHub profile!
-
-I'm Shriyashi, currently pursuing B.Tech in Computer Science & Engineering (Data Science) 🎓
-
-💻 I love building clean, responsive and user-friendly web applications
-🌐 Working with the MERN stack (MongoDB, Express.js, React, Node.js)
-🧠 Solving problems on LeetCode to sharpen my DSA skills
-📊 Exploring Data Science and turning data into insights
-🌱 Always learning, always building, always improving
-🤝 Open to collaborating on interesting projects
-<br/>
-🛠️ Tech Stack
-💻 Languages
-<p> <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/> </p>
-🎨 Frontend
-<p> <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/> <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/> <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/> </p>
-⚙️ Backend & Database
-<p> <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/> <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js"/> <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/> </p>
-🧰 Tools & Platforms
-<p> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/> <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/> </p>
-📊 GitHub Stats
-<div align="center"> <img height="180" src="https://github-readme-stats.vercel.app/api?username=shriyashi2007-lang&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub stats"/> <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shriyashi2007-lang&layout=compact&theme=radical&hide_border=true" alt="Top languages"/> </div> <div align="center"> <img src="https://github-readme-streak-stats.herokuapp.com/?user=shriyashi2007-lang&theme=radical&hide_border=true" alt="GitHub streak"/> </div> <div align="center"> <a href="https://github.com/ryo-ma/github-profile-trophy"> <img src="https://github-profile-trophy.vercel.app/?username=shriyashi2007-lang&theme=radical&no-frame=true&row=1&column=7" alt="Trophies"/> </a> </div>
-🚀 Currently
-	
-🔭 Working on	Full-stack projects with the MERN stack
-🌱 Learning	Advanced React, TypeScript & Data Science concepts
-🧩 Practicing	Data Structures & Algorithms on LeetCode
-🎯 Goal	Becoming a skilled full-stack & data-driven developer
-🤝 Connect With Me
-<p align="center"> <a href="https://github.com/shriyashi2007-lang"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a> <a href="https://www.linkedin.com/in/shriyashi-kathait-630073381/?"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href=https://leetcode.com/u/shriyashi/><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a> <a href="shriyashi2007@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a> </p>
 <div align="center">
-⭐ Thanks for visiting my profile! Feel free to explore my repositories. ⭐
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=6366F1&center=true&vCenter=true&width=500&lines=Keep+coding.+Keep+growing.+%F0%9F%92%9C" alt="footer typing"/> <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=120&section=footer" width="100%" alt="footer"/> </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=7B1E3B&height=180&section=header&text=Shriyashi&fontSize=58&fontColor=F8E7D0&fontAlignY=38&animation=fadeIn" alt="Shriyashi profile header" />
+
+# Shriyashi
+
+### Full-Stack Developer | Data Analyst | Computer Science Engineering Student
+
+[Portfolio](https://shriyashi-portfolio-h15w.vercel.app/) · [GitHub](https://github.com/shriyashi2007-lang) · [Email](mailto:shriyashi2007@gmail.com)
+
+</div>
+
+## About Me
+
+I am a Computer Science Engineering student at K.R. Mangalam University, currently pursuing my B.Tech from 2025 to 2029. I build practical, user-focused applications across full-stack development, data analytics, artificial intelligence, and dashboard design.
+
+I enjoy turning ideas into clean interfaces, reliable APIs, useful visualizations, and accessible digital experiences. I currently maintain a 9+ CGPA and received a 35% merit scholarship for academic performance.
+
+## What I Work With
+
+### Programming and Data
+
+Python, Java, JavaScript, TypeScript, SQL, HTML5, CSS3, Pandas, NumPy, Excel, Tableau, data visualization, and business intelligence dashboards.
+
+### Full-Stack Development
+
+React, Vite, Tailwind CSS, FastAPI, Express, REST APIs, MySQL, responsive design, frontend architecture, and backend integration.
+
+### Tools and Foundations
+
+Git, GitHub, VS Code, Jupyter Notebook, Figma, data structures and algorithms, object-oriented programming, DBMS, operating systems, and computer networks.
+
+## Featured Projects
+
+| Project | Description | Links |
+| --- | --- | --- |
+| [Campus Cart](https://campus-cart-capstone-project-of-web.vercel.app/) | Full-stack campus marketplace for discovering student essentials, with a React frontend and Express API foundation. | [Live demo](https://campus-cart-capstone-project-of-web.vercel.app/) · [Source](https://github.com/shriyashi2007-lang/campus-cart-capstone-project-of-web-development) |
+| [DevTrack](https://dev-track-nszh.vercel.app/) | DSA and coding practice platform focused on consistency, progress, and spaced repetition. | [Live demo](https://dev-track-nszh.vercel.app/) · [Source](https://github.com/shriyashi2007-lang/dev-track-) |
+| [AI Productivity Dashboard](https://ai-productivity-dashboard-taupe.vercel.app/) | Productivity workspace combining tasks, notes, and an AI assistant. | [Live demo](https://ai-productivity-dashboard-taupe.vercel.app/) · [Source](https://github.com/shriyashi2007-lang/Ai-Productivity-Dashboard) |
+| [Student Resume Builder](https://student-resume-builder.vercel.app/) | Resume generator that formats student details and supports PDF downloads. | [Live demo](https://student-resume-builder.vercel.app/) · [Source](https://github.com/shriyashi2007-lang/student-resume-builder) |
+| [Student Scoreboard](https://student-scoreboard-five.vercel.app/) | Student performance dashboard with visual analytics and CSV tools. | [Live demo](https://student-scoreboard-five.vercel.app/) · [Source](https://github.com/shriyashi2007-lang/Student-Scoreboard) |
+| Async Weather Tracker | Asynchronous city weather search with API integration and search history. | [Source](https://github.com/shriyashi2007-lang/async-Weather-Tracker) |
+| Weather Data Visualizer | Python application for exploring and visualizing weather data. | [Source](https://github.com/shriyashi2007-lang/weather-data-visualizer-) |
+| Trinethra Feedback Analyzer | AI-assisted transcript analysis with evidence extraction and rubric scoring. | [Source](https://github.com/shriyashi2007-lang/Supervisor-Feedback-Analyzer-Trinethra-Module) |
+
+## Achievements and Experience
+
+- 9+ CGPA in B.Tech Computer Science Engineering.
+- 35% Merit Scholarship for Class XII academic performance.
+- Participated in three hackathons, including Smart India Hackathon 2025 and Arambhathon 2025 AI Hackathon.
+- Completed the Deloitte Data Analytics Job Simulation through Forage.
+- Built projects spanning data analytics, AI, full-stack development, weather intelligence, and student productivity.
+
+## Portfolio Dashboard
+
+The portfolio includes interactive sections for my projects, skills, tools, story, achievements, and contact information. Visit the live site to explore the complete visual dashboard:
+
+<div align="center">
+
+[Open my portfolio dashboard](https://shriyashi-portfolio-h15w.vercel.app/)
+
+</div>
+
+## GitHub Activity
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=shriyashi2007-lang&show_icons=true&hide_border=true&title_color=7B1E3B&icon_color=7B1E3B&text_color=4A2631&bg_color=FFF9F5&rank_icon=github" alt="Shriyashi GitHub statistics" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shriyashi2007-lang&layout=compact&hide_border=true&title_color=7B1E3B&text_color=4A2631&bg_color=FFF9F5" alt="Shriyashi top languages" />
+
+<br />
+
+<img src="https://streak-stats.demolab.com?user=shriyashi2007-lang&hide_border=true&background=FFF9F5&ring=7B1E3B&fire=C56A7A&currStreakLabel=7B1E3B&sideLabels=4A2631&dates=6E5960" alt="Shriyashi GitHub contribution streak" />
+
+<br />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=shriyashi2007-lang&bg_color=FFF9F5&color=4A2631&line=7B1E3B&point=C56A7A&area=true&hide_border=true" alt="Shriyashi GitHub activity graph" />
+
+</div>
+
+## Currently Learning
+
+Advanced full-stack architecture, practical data analytics, business intelligence, AI-assisted applications, API design, and scalable frontend systems.
+
+## Contact
+
+I am open to internships, collaborative projects, and opportunities where I can contribute through full-stack development, data analysis, and thoughtful product engineering.
+
+Email: [shriyashi2007@gmail.com](mailto:shriyashi2007@gmail.com)
+
+Portfolio: [shriyashi-portfolio-h15w.vercel.app](https://shriyashi-portfolio-h15w.vercel.app/)
+
+GitHub: [github.com/shriyashi2007-lang](https://github.com/shriyashi2007-lang)
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=7B1E3B&height=100&section=footer" alt="Profile footer" />
+
+</div>

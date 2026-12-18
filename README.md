@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=7B1E3B&height=180&section=header&text=Shriyashi&fontSize=58&fontColor=F8E7D0&fontAlignY=38&animation=fadeIn" alt="Shriyashi profile header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=71856A&height=180&section=header&text=Shriyashi&fontSize=58&fontColor=FFF8EA&fontAlignY=38&animation=fadeIn" alt="Shriyashi profile header" />
 
 # Shriyashi
 
@@ -10,7 +10,7 @@
 
 </div>
 
-<img align="left" width="170" src="https://capsule-render.vercel.app/api?type=rounded&color=7B1E3B&height=170&section=header&text=FULL%20STACK%20%7C%20DATA&fontSize=16&fontColor=F8E7D0&fontAlignY=50" alt="Full-stack and data sticker" />
+<img align="left" width="170" src="https://raw.githubusercontent.com/shriyashi2007-lang/shriyashi/main/github-profile-girl-sticker.svg" alt="Animated girl developer sticker" />
 
 ## About Me
 
@@ -32,9 +32,21 @@ React, Vite, Tailwind CSS, FastAPI, Express, REST APIs, MySQL, responsive design
 
 Git, GitHub, VS Code, Jupyter Notebook, Figma, data structures and algorithms, object-oriented programming, DBMS, operating systems, and computer networks.
 
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/shriyashi2007-lang/shriyashi/main/github-profile-skills.svg" alt="Moving technical skills ticker" width="100%" />
+
+</div>
+
 ## Project Orbit
 
 The projects below form the core of my portfolio. The circular layout represents how I move between frontend experiences, backend systems, analytics, and AI while keeping the portfolio at the center.
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/shriyashi2007-lang/shriyashi/main/github-project-sphere.svg" alt="Shriyashi project sphere" width="100%" />
+
+</div>
 
 <div align="center">
 
@@ -79,7 +91,7 @@ The projects below form the core of my portfolio. The circular layout represents
 
 ## Portfolio Dashboard
 
-The portfolio includes interactive sections for my projects, skills, tools, story, achievements, and contact information. Visit the live site to explore the complete visual dashboard:
+The portfolio includes interactive sections for projects, skills, tools, story, dashboard views, and contact information.
 
 <div align="center">
 
@@ -91,16 +103,17 @@ The portfolio includes interactive sections for my projects, skills, tools, stor
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=shriyashi2007-lang&show_icons=true&hide_border=true&title_color=7B1E3B&icon_color=7B1E3B&text_color=4A2631&bg_color=FFF9F5&rank_icon=github" alt="Shriyashi GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shriyashi2007-lang&layout=compact&hide_border=true&title_color=7B1E3B&text_color=4A2631&bg_color=FFF9F5" alt="Shriyashi top languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=shriyashi2007-lang&show_icons=true&hide_border=true&title_color=71856A&icon_color=71856A&text_color=52604D&bg_color=FFF9F5&rank_icon=github" alt="Shriyashi GitHub statistics" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shriyashi2007-lang&layout=compact&hide_border=true&title_color=71856A&text_color=52604D&bg_color=FFF9F5" alt="Shriyashi top languages" />
 
 <br />
 
-<img src="https://streak-stats.demolab.com?user=shriyashi2007-lang&hide_border=true&background=FFF9F5&ring=7B1E3B&fire=C56A7A&currStreakLabel=7B1E3B&sideLabels=4A2631&dates=6E5960" alt="Shriyashi GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=shriyashi2007-lang&hide_border=true&background=FFF9F5&ring=71856A&fire=A8B89A&currStreakLabel=71856A&sideLabels=52604D&dates=6E5960" alt="Shriyashi GitHub contribution streak" />
 
 <br />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shriyashi2007-lang&bg_color=FFF9F5&color=4A2631&line=7B1E3B&point=C56A7A&area=true&hide_border=true" alt="Shriyashi GitHub activity graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=shriyashi2007-lang&bg_color=FFF9F5&color=52604D&line=71856A&point=A8B89A&area=true&hide_border=true" alt="Shriyashi GitHub activity graph" />
 
 </div>
 
@@ -120,6 +133,6 @@ GitHub: [github.com/shriyashi2007-lang](https://github.com/shriyashi2007-lang)
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=7B1E3B&height=100&section=footer" alt="Profile footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=71856A&height=100&section=footer" alt="Profile footer" />
 
 </div>

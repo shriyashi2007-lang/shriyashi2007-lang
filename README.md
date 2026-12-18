@@ -10,11 +10,13 @@
 
 </div>
 
+<img align="left" width="170" src="https://capsule-render.vercel.app/api?type=rounded&color=7B1E3B&height=170&section=header&text=FULL%20STACK%20%7C%20DATA&fontSize=16&fontColor=F8E7D0&fontAlignY=50" alt="Full-stack and data sticker" />
+
 ## About Me
 
 I am a Computer Science Engineering student at K.R. Mangalam University, currently pursuing my B.Tech from 2025 to 2029. I build practical, user-focused applications across full-stack development, data analytics, artificial intelligence, and dashboard design.
 
-I enjoy turning ideas into clean interfaces, reliable APIs, useful visualizations, and accessible digital experiences. I currently maintain a 9+ CGPA and received a 35% merit scholarship for academic performance.
+My work combines clean interfaces, reliable APIs, practical analytics, and accessible digital experiences. I am currently pursuing Computer Science Engineering and building projects across full-stack development, AI, and data visualization.
 
 ## What I Work With
 
@@ -30,6 +32,38 @@ React, Vite, Tailwind CSS, FastAPI, Express, REST APIs, MySQL, responsive design
 
 Git, GitHub, VS Code, Jupyter Notebook, Figma, data structures and algorithms, object-oriented programming, DBMS, operating systems, and computer networks.
 
+## Project Orbit
+
+The projects below form the core of my portfolio. The circular layout represents how I move between frontend experiences, backend systems, analytics, and AI while keeping the portfolio at the center.
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center"><a href="https://dev-track-nszh.vercel.app/"><b>DevTrack</b></a><br />DSA practice</td>
+<td align="center">↗</td>
+<td align="center"><a href="https://ai-productivity-dashboard-taupe.vercel.app/"><b>AI Productivity</b></a><br />AI workspace</td>
+</tr>
+<tr>
+<td align="center">↖</td>
+<td align="center"><a href="https://shriyashi-portfolio-h15w.vercel.app/"><b>SHRIYASHI</b></a><br />Portfolio hub</td>
+<td align="center">↘</td>
+</tr>
+<tr>
+<td align="center"><a href="https://campus-cart-capstone-project-of-web.vercel.app/"><b>Campus Cart</b></a><br />Full-stack marketplace</td>
+<td align="center">↙</td>
+<td align="center"><a href="https://student-scoreboard-five.vercel.app/"><b>Student Scoreboard</b></a><br />Analytics dashboard</td>
+</tr>
+</table>
+
+</div>
+
+<div align="center">
+
+[Student Resume Builder](https://student-resume-builder.vercel.app/) · [Async Weather Tracker](https://github.com/shriyashi2007-lang/async-Weather-Tracker) · [Weather Data Visualizer](https://github.com/shriyashi2007-lang/weather-data-visualizer-) · [Trinethra Feedback Analyzer](https://github.com/shriyashi2007-lang/Supervisor-Feedback-Analyzer-Trinethra-Module)
+
+</div>
+
 ## Featured Projects
 
 | Project | Description | Links |
@@ -42,14 +76,6 @@ Git, GitHub, VS Code, Jupyter Notebook, Figma, data structures and algorithms, o
 | Async Weather Tracker | Asynchronous city weather search with API integration and search history. | [Source](https://github.com/shriyashi2007-lang/async-Weather-Tracker) |
 | Weather Data Visualizer | Python application for exploring and visualizing weather data. | [Source](https://github.com/shriyashi2007-lang/weather-data-visualizer-) |
 | Trinethra Feedback Analyzer | AI-assisted transcript analysis with evidence extraction and rubric scoring. | [Source](https://github.com/shriyashi2007-lang/Supervisor-Feedback-Analyzer-Trinethra-Module) |
-
-## Achievements and Experience
-
-- 9+ CGPA in B.Tech Computer Science Engineering.
-- 35% Merit Scholarship for Class XII academic performance.
-- Participated in three hackathons, including Smart India Hackathon 2025 and Arambhathon 2025 AI Hackathon.
-- Completed the Deloitte Data Analytics Job Simulation through Forage.
-- Built projects spanning data analytics, AI, full-stack development, weather intelligence, and student productivity.
 
 ## Portfolio Dashboard
 

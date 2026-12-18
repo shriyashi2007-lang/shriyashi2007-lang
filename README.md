@@ -91,7 +91,7 @@ The projects below form the core of my portfolio. The circular layout represents
 
 ## Portfolio Dashboard
 
-The portfolio includes interactive sections for projects, skills, tools, story, dashboard views, and contact information.
+The portfolio includes interactive sections for my projects, skills, tools, story, achievements, and contact information. Visit the live site to explore the complete visual dashboard:
 
 <div align="center">
 
@@ -104,7 +104,6 @@ The portfolio includes interactive sections for projects, skills, tools, story, 
 <div align="center">
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=shriyashi2007-lang&show_icons=true&hide_border=true&title_color=71856A&icon_color=71856A&text_color=52604D&bg_color=FFF9F5&rank_icon=github" alt="Shriyashi GitHub statistics" />
-
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shriyashi2007-lang&layout=compact&hide_border=true&title_color=71856A&text_color=52604D&bg_color=FFF9F5" alt="Shriyashi top languages" />
 
 <br />

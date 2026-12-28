@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://gifdb.com/images/branded/high/artificial-intelligence-jasper-robot-waving-frsydzm47eh1f83h.gif" width="300" alt="Waving robot"/>
+  <img src="./assets/robot.gif" width="300" alt="Waving robot"/>
   <h1><b>SHRIYASHI</b></h1>
   <br/>
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=24&duration=2500&pause=1200&color=00F0FF&center=true&vCenter=true&repeat=true&width=650&height=50&lines=I+am+Shriyashi;Full-Stack+Developer;Data+%26+AI+Enthusiast;Building+practical+web+apps" alt="Typing SVG" /></a>

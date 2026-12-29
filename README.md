@@ -39,13 +39,13 @@
 <table>
 <tr>
 <td align="center" width="50%">
-  <a href="https://dev-track-nszh.vercel.app/"><img src="./assets/placeholder/devtrack.png" width="380" alt="DevTrack"/></a>
+  <a href="https://dev-track-nszh.vercel.app/"><img src="./assets/devtrack.png" width="380" alt="DevTrack"/></a>
   <br/><b>DevTrack</b><br/>
   DSA and coding practice platform<br/>
   <a href="https://github.com/shriyashi2007-lang/dev-track-">Source</a>
 </td>
 <td align="center" width="50%">
-  <a href="https://campus-cart-capstone-project-of-web.vercel.app/"><img src="./assets/placeholder/campus-cart.png" width="380" alt="Campus Cart"/></a>
+  <a href="https://campus-cart-capstone-project-of-web.vercel.app/"><img src="./assets/campus-cart.png" width="380" alt="Campus Cart"/></a>
   <br/><b>Campus Cart</b><br/>
   Full-stack campus marketplace<br/>
   <a href="https://github.com/shriyashi2007-lang/campus-cart-capstone-project-of-web-development">Source</a>
@@ -53,13 +53,13 @@
 </tr>
 <tr>
 <td align="center" width="50%">
-  <a href="https://github.com/shriyashi2007-lang/async-Weather-Tracker"><img src="./assets/placeholder/async-weather.png" width="380" alt="Async Weather Tracker"/></a>
+  <a href="https://github.com/shriyashi2007-lang/async-Weather-Tracker"><img src="./assets/async-weather.png" width="380" alt="Async Weather Tracker"/></a>
   <br/><b>Async Weather Tracker</b><br/>
   Asynchronous weather tracking app<br/>
   <a href="https://github.com/shriyashi2007-lang/async-Weather-Tracker">Source</a>
 </td>
 <td align="center" width="50%">
-  <a href="https://student-resume-builder.vercel.app/"><img src="./assets/placeholder/resume-builder.png" width="380" alt="Student Resume Builder"/></a>
+  <a href="https://student-resume-builder.vercel.app/"><img src="./assets/resume-builder.png" width="380" alt="Student Resume Builder"/></a>
   <br/><b>Student Resume Builder</b><br/>
   Resume generator with PDF downloads<br/>
   <a href="https://github.com/shriyashi2007-lang/student-resume-builder">Source</a>

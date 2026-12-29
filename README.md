@@ -10,15 +10,15 @@
       <img src="./assets/robot.gif" width="140" alt="Waving robot"/>
     </td>
     <td align="center">
-      <a href="#about-me"><img src="./assets/nav/about.svg" alt="About me" height="36"/></a>
-      <img src="./assets/nav/dot.svg" height="36" alt=""/>
-      <a href="#skills"><img src="./assets/nav/skills.svg" alt="Skills" height="36"/></a>
-      <img src="./assets/nav/dot.svg" height="36" alt=""/>
-      <a href="#projects"><img src="./assets/nav/projects.svg" alt="Projects" height="36"/></a>
-      <img src="./assets/nav/dot.svg" height="36" alt=""/>
-      <a href="#github-stats"><img src="./assets/nav/stats.svg" alt="GitHub stats" height="36"/></a>
-      <img src="./assets/nav/dot.svg" height="36" alt=""/>
-      <a href="#lets-connect"><img src="./assets/nav/connect.svg" alt="Connect" height="36"/></a>
+      <a href="#about-me"><img src="./assets/about.svg" alt="About me" height="36"/></a>
+      <img src="./assets/dot.svg" height="36" alt=""/>
+      <a href="#skills"><img src="./assets/skills.svg" alt="Skills" height="36"/></a>
+      <img src="./assets/dot.svg" height="36" alt=""/>
+      <a href="#projects"><img src="./assets/projects.svg" alt="Projects" height="36"/></a>
+      <img src="./assets/dot.svg" height="36" alt=""/>
+      <a href="#github-stats"><img src="./assets/stats.svg" alt="GitHub stats" height="36"/></a>
+      <img src="./assets/dot.svg" height="36" alt=""/>
+      <a href="#lets-connect"><img src="./assets/connect.svg" alt="Connect" height="36"/></a>
     </td>
     <td align="center" width="160">
       <img src="./assets/robot.gif" width="140" alt="Waving robot"/>

@@ -12,7 +12,7 @@
     <td align="center">
       <a href="#about-me"><img src="./assets/about.svg" alt="About me" height="36"/></a>
       <img src="./assets/dot.svg" height="36" alt=""/>
-      <a href="#skills"><img src="./assets/skills.svg" alt="Skills" height="36"/></a>
+      <a href="#skills"><img src="./assets/skills_1.svg" alt="Skills" height="36"/></a>
       <img src="./assets/dot.svg" height="36" alt=""/>
       <a href="#projects"><img src="./assets/projects.svg" alt="Projects" height="36"/></a>
       <img src="./assets/dot.svg" height="36" alt=""/>

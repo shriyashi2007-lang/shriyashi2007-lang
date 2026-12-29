@@ -88,8 +88,7 @@
 
 <div align="center">
 
-<img height="180" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=shriyashi2007-lang&show_icons=true&theme=tokyonight&hide_border=true" />
-<img height="180" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shriyashi2007-lang&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="720" alt="GitHub stats" src="./assets/github-stats-card.svg"/>
 
 <img alt="GitHub streak" src="https://github-readme-streak-stats.herokuapp.com/?user=shriyashi2007-lang&theme=tokyonight&hide_border=true" />
 

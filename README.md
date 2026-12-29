@@ -4,27 +4,17 @@
 
 <br/>
 
-<table>
-  <tr>
-    <td align="center" width="160">
-      <img src="./assets/robot.gif" width="140" alt="Waving robot"/>
-    </td>
-    <td align="center">
-      <a href="#about-me"><img src="./assets/about.svg" alt="About me" height="36"/></a>
-      <img src="./assets/dot.svg" height="36" alt=""/>
-      <a href="#skills"><img src="./assets/skills_1.svg" alt="Skills" height="36"/></a>
-      <img src="./assets/dot.svg" height="36" alt=""/>
-      <a href="#projects"><img src="./assets/projects.svg" alt="Projects" height="36"/></a>
-      <img src="./assets/dot.svg" height="36" alt=""/>
-      <a href="#github-stats"><img src="./assets/stats.svg" alt="GitHub stats" height="36"/></a>
-      <img src="./assets/dot.svg" height="36" alt=""/>
-      <a href="#lets-connect"><img src="./assets/connect.svg" alt="Connect" height="36"/></a>
-    </td>
-    <td align="center" width="160">
-      <img src="./assets/robot.gif" width="140" alt="Waving robot"/>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="#about-me"><img src="./assets/about.svg" alt="About me" height="32"/></a>
+  <img src="./assets/dot.svg" height="32" alt=""/>
+  <a href="#skills"><img src="./assets/skills_1.svg" alt="Skills" height="32"/></a>
+  <img src="./assets/dot.svg" height="32" alt=""/>
+  <a href="#projects"><img src="./assets/projects.svg" alt="Projects" height="32"/></a>
+  <img src="./assets/dot.svg" height="32" alt=""/>
+  <a href="#github-stats"><img src="./assets/stats.svg" alt="GitHub stats" height="32"/></a>
+  <img src="./assets/dot.svg" height="32" alt=""/>
+  <a href="#lets-connect"><img src="./assets/connect.svg" alt="Connect" height="32"/></a>
+</p>
 
 </div>
 
